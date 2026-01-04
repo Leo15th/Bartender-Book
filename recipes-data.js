@@ -1,5 +1,4 @@
 const RECIPES = [
-    // RumBase
     {
         id: "mojito",
         name: "Mojito",
@@ -24,7 +23,7 @@ const RECIPES = [
             "Gently muddle mint with lime, sugar syrup",
             "Fill the glass with crush ice",
             "Add rum and lime juice. Stir Gently",
-            "Top with Soda water"
+            "Top with Soda water",
         ],
 
         tip:[
@@ -33,7 +32,6 @@ const RECIPES = [
             "Clap mint before muddle to release aroma"
         ]
     },
-	// VodkaBase
 	{
     	id: "espresso-martini",
     	name: "Espresso Martini",
@@ -65,7 +63,6 @@ const RECIPES = [
        	"Chill the glass to keep the drink cold longer"
     	]
 	},
-	// GinBase
 	{
 		id:"negroni",
 		name:"Negroni",
@@ -96,7 +93,6 @@ const RECIPES = [
 			"Stir, never shake, to keep clarity"
 		]
 	},
-    // TequilaBase
 	{
 		id:"margarita",
 		name:"Margarita",
@@ -128,7 +124,6 @@ const RECIPES = [
 			"Chill the glass for a sharper taste",
 		]
 	},
-	// WhiskeyBase
 	{
 		id:"old-fashioned",
 		name:"Old Fashioned",
@@ -160,4 +155,111 @@ const RECIPES = [
         "Do not over-stir to keep the drink strong"
     ]
 	},
+	{
+		id: "pina-colada",
+		name: "Pina Colada",
+		desc: "Creamy, Tropocal & Smooth Classic",
+		image: "img/pina-colada.jpg",
+		difficulty: "Easy",
+		time: "5 mins",
+		base: "Rum",
+		
+		ingredients: [
+			"45ml white rum",
+			"30ml coconut cream",
+			"60ml pineapple juice",
+			"Ice cubes",
+				
+			"Pineapple slice",
+			"Maraschino cherry"
+		],
+		method: [
+			"Add rum, coconut cream and pineapple juice into a blender",
+			"Add a scoop of ice",
+			"Blend until smooth and creamy",
+			"Pour into a chilled glads",
+			"Garnish with pineapple and cherry"
+		],
+		tip: [
+		"Use coconut cream, not coconut milk, for richness",
+		"Fresh pineapple juice gives better flavour",
+		"Blend longer for a smoother texture"
+		]
+	},
+	{
+		id:"long-island",
+		name: "Long Island",
+		desc:"Strong, Refreshing & Deceptively Smooth",
+		image: "img/long-island.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Rum",
+			"Vodka",
+			"Gin",
+			"Tequila",
+			"Liqueur"
+		],
+		ingredients:[
+			"15ml white rum",
+			"15ml gin",
+			"15ml vodka",
+			"15ml tequila",
+			"15ml contreau or triple sec",
+			"20ml syrup",
+			"30ml lemon juice",
+			"Coca-Cola"
+		],
+		method:[
+			"Fill a high ball glass with ice",
+			"Add rum, vodka, gin, tequila and contreau",
+			"Add lemon juice and sugar syrup",
+			"Stir gently to combine",
+			"Top with cola",
+			"Garnish with lemon wedge"
+		],
+		tip:[
+			"Use equal measure to keep balance",
+			"Do not over pour or it will be too strong",
+			"Top with cola slowly to keep color"
+		]
+	},
+	{
+		id:"long-island iced tea",
+		name: "Long Island Iced Tea",
+		desc:"Strong, Refreshing & Deceptively Smooth",
+		image: "img/long-island.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Rum",
+			"Vodka",
+			"Gin",
+			"Tequila",
+			"Liqueur"
+		],
+		ingredients:[
+			"15ml white rum",
+			"15ml gin",
+			"15ml vodka",
+			"15ml tequila",
+			"15ml contreau or triple sec",
+			"20ml syrup",
+			"20ml lemon juice",
+			"iced tea lemon"
+		],
+		method:[
+			"Fill a high ball glass with ice",
+			"Add rum, vodka, gin, tequila and contreau",
+			"Add lemon juice and sugar syrup",
+			"Stir gently to combine",
+			"Top with iced tea lemon",
+			"Garnish with lemon wedge"
+		],
+		tip:[
+			"Use equal measure to keep balance",
+			"Do not over pour or it will be too strong",
+			"Top with iced tea lemon slowly to keep color"
+		]
+	}
 ]

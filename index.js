@@ -29,7 +29,7 @@ function renderFeaturedRecipes(list) {
         alt="${recipe.name}"
         class="w-full h-72 object-cover rounded-lg"
       >
-      <h3 class="font-bold text-2xl capitalize">${recipe.name}</h3>
+      <h3 class="font-bold text-2xl capitalize min-h-[4rem]">${recipe.name}</h3>
       <a
         href="recipe.html?id=${recipe.id}"
         class="inline-block px-4 py-2 bg-amber-300 rounded-lg font-bold capitalize text-black hover:bg-amber-400 hover:text-white text-shadow-amber-600 text-shadow-lg"
