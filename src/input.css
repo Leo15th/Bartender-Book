@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+* {
+    @apply transform duration-300
+}
+#recipesFilters > button{
+    @apply capitalize bg-amber-400 px-6 overflow-hidden py-3 font-bold rounded-lg text-xl hover:bg-amber-500 w-full
+}
+
+button {
+    @apply text-shadow-amber-600 text-shadow-lg
+}

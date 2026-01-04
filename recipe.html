@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body class="bg-gray-600 text-white">
+    <nav class="px-20 py-4 flex gap-6 text-white">
+        <a href="index.html" class="hover:text-amber-400">Home</a>
+        <a href="recipes.html" class="hover:text-amber-400">All Recipes</a>
+    </nav>
+    <!-- herosection -->
+    <section class="px-24 py-16 grid md:grid-cols-2 gap-8 items-center">
+        <div class="py-20">
+            <h1 id="recipeTitle" class="text-5xl font-bold mb-6"></h1>
+            <p id="recipeDesc" class="text-white text-xl mb-8"></p>
+            <div id="recipeMeta" class="flex gap-4"></div>
+        </div>
+        <div>
+            <img src="" alt="" id="recipeImage" class="w-auto aspect-[4/5] max-h-[500px] object-contain rounded-xl shadow-2xl p-4" alt="">
+        </div>
+    </section>
+    
+    <!-- ingredients section-->
+    <section class="px-20 py-16">
+        <h2 class="text-3xl font-bold mb-6">ingredients</h2>
+        <ul id="ingredientList" class="space-y-3"></ul>
+    </section>
+    <!-- method -->
+    <section class="px-20 py-16">
+        <h2 class="text-3xl font-bold mb-6">Method</h2>
+        <ol id="methodList" class="space-y-4"></ol>
+    </section>
+    <!-- tip -->
+    <section class="px-20 py-16">
+        <h2 class="text-3xl font-bold mb-6">Tip</h2>
+        <ol id="tipList" class="space-y-4"></ol>
+    </section>
+
+    <script src="recipes-data.js"></script>
+    <script src="recipe-page.js"></script>
+</body>
+</html>

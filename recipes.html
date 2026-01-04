@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipes</title>
+    <link rel="stylesheet" href="src/output.css">
+</head>
+<body>
+    <nav class="bg-gray-950 text-white px-4 md:px-10 lg:px-20 py-4 flex items-center justify-between">
+    <!-- Logo / Brand -->
+        <a href="index.html" class="text-2xl lg:text-3xl font-bold text-amber-400">
+            Bartender<span class="text-white">Book</span>
+        </a>
+
+        <!-- Links -->
+        <ul class="flex gap-8 capitalize font-semibold">
+            <li>
+                <a href="index.html" class="hover:text-amber-400 transition">home</a>
+            </li>
+            <li>
+                <a href="recipes.html" class="text-amber-400">recipes</a>
+            </li>
+            <!-- <li>
+                <a href="#" class="hover:text-amber-400 transition">about</a>
+            </li> -->
+        </ul>
+    </nav>
+
+    <section id="recipesHeroSection">
+        <div class="text-white relative px-20 py-16 bg-cover bg-center" style="background-image: url(img/barBackground.jpg);">
+            <div class="absolute inset-0 bg-black/70"></div>
+            <div class="relative z-10 space-y-6 text-center">
+                <h1 class="capitalize text-4xl font-bold">all cocktail recipes</h1>
+                <p class="text-lg text-orange-300">Browse bartender-approved drinks for every occasion</p>
+            </div>
+        </div>
+        <div class="bg-gray-950 text-white">
+            <div class="grow h-5 bg-amber-400" style="clip-path: polygon(80% 0%, 100% 10%, 80% 20%, 20% 20%, 0% 10%, 20% 0%);"></div>
+            <div id="recipesFilters" class="py-6 grid grid-cols-3 md:grid-cols-5 lg:grid-cols-9 gap-4 place-items-center px-10 capitalize">
+                <button data-category="all">all</button>
+                <button data-category="rum">rum</button>
+                <button data-category="vodka">vodka</button>
+                <button data-category="gin">gin</button>
+                <button data-category="tequila">tequila</button>
+                <button data-category="whiskey">whiskey</button>
+                <button data-category="liqueur">liqueur</button>
+                <button data-category="wine">wine</button>
+                <button data-category="mocktails">mocktails</button>
+            </div>
+            <div class="grow h-5 bg-amber-400" style="clip-path: polygon(80% 80%, 100% 90%, 80% 100%, 20% 100%, 0% 90%, 20% 80%);"></div>
+        </div>
+    </section>
+    
+    <section class="px-4 md:px-16 lg:px-20 py-14">
+        <div id="recipesGrid" class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 md:gap-6 lg:gap-8">
+            <!-- Js injects recipes cards here -->
+        </div>
+    </section>
+
+    <script src="recipes-data.js"></script>
+    <script src="recipes-logic.js"></script>
+</body>
+</html>
