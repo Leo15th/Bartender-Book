@@ -28,8 +28,9 @@ if (grid) {
 
 filterButtons.forEach(button =>{
     button.addEventListener("click", ()=>{
-        filterButtons.forEach(btn =>
-            btn.classList.remove("bg-amber-400", "text-black"));
+        filterButtons.forEach(btn => {
+            btn.classList.remove("bg-amber-400", "text-black")
+        });
             button.classList.add("bg-amber-400", "text-black")
         const category = button.dataset.category ;
 
@@ -37,19 +38,19 @@ filterButtons.forEach(button =>{
             renderRecipes(RECIPES);
         } else {
             const filteredRecipes = RECIPES.filter(recipe =>{
-                return recipe.base.toLowerCase() === category;
+                return recipe.base.some(b=>
+                    b.toLowerCase() === category.toLowerCase()
+                );
             });
             renderRecipes(filteredRecipes)
         }
     })
 })
 
-const params = newURLsearchParams(window.location.search);
+const params = new URLSearchParams(window.location.search);
 const categoryFromURL = params.get("category");
 
 if (categoryFromURL && grid) {
-    const filteredRecipes = RECIPES.filter(r=>recipe.base.toLowerCase() === categoryFromURL);
+    const filteredRecipes = RECIPES.filter(recipe=>recipe.base.toLowerCase() === categoryFromURL.toLowerCase());
     renderRecipes(filteredRecipes);
-} else if(grid) {
-    renderRecipes(RECIPES)
 }

@@ -1,4 +1,11 @@
 const featuredContainer = document.getElementById("featuredRecipes");
+const filterLinks = document.querySelectorAll("#filterLinks li");
+
+filterLinks.forEach(link=>{
+  link.addEventListener("click", ()=>{
+    window.alert("This links are under maintainence")
+  })
+})
 
 if (featuredContainer) {
   renderByScreen();

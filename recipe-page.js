@@ -11,10 +11,28 @@ if (!recipe) {
     document.getElementById("recipeImage").src = recipe.image;
     
     document.getElementById("recipeMeta").innerHTML =`
-    <span class="bg-amber-400 text-black px-4 py-2 rounded-lg">${recipe.difficulty}</span>
-    <span class="bg-zinc-700 px-4 py-2 rounded-lg">${recipe.time}</span>
-    <span class="bg-zinc-700 px-4 py-2 rounded-lg capitalize">${recipe.base}</span>
+    <span class="bg-amber-400 text-black px-4 py-2 rounded-lg min-w-[90px] text-center">${recipe.difficulty}</span>
+    <span class="bg-zinc-700 px-4 py-2 rounded-lg min-w-[90px] text-center">${recipe.time}</span>
+    
+    <span class="relative bg-zinc-700 px-4 py-2 rounded-lg min-w-[90px] text-center cursor-pointer" data-tooltip> 
+        ${recipe.base.length} bases 
+        <span class="tooltip hidden absolute left-1/2 -translate-x-1/2 top-full mt-2 bg-black text-white text-sm px-3 py-2 rounded-lg w-max max-w-[220px] text-center shadow-xl z-50
+        ">
+            ${recipe.base.join(", ")}
+        </span>
+    </span>
     `;
+    document.addEventListener("click", (e) =>{
+        const wrappers = document.querySelectorAll("[data-tooltip]");
+        wrappers.forEach(wrapper => {
+            const tooltip = wrapper.querySelector(".tooltip");
+            if (wrapper.contains(e.target)){
+                tooltip.classList.toggle("hidden");
+            } else{
+                tooltip.classList.add("hidden")
+            }
+        });
+    })
     
     document.getElementById("ingredientList").innerHTML= recipe.ingredients.map(i=>`
         <li>&#8226 ${i}</li>`).join("");

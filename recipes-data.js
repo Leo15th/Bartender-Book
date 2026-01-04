@@ -6,7 +6,7 @@ const RECIPES = [
         image: "img/mojito.jpg",
         difficulty: "Easy",
         time: "5 mins",
-        base: "Rum",
+        base: ["Rum"],
 
         ingredients: [
             "50ml white rum",
@@ -39,7 +39,7 @@ const RECIPES = [
     	image: "img/espressoMartini.jpg",
     	difficulty: "Easy",
     	time: "5 mins",
-    	base: "Vodka",
+    	base: ["Vodka"],
 
     	ingredients: [
       	"50ml vodka",
@@ -70,7 +70,7 @@ const RECIPES = [
 		image:"img/negroni.jpg",
 		difficulty:"Easy",
 		time:"5 mins",
-		base:"Gin",
+		base:["Gin"],
 		
 		ingredients:[
 			"30ml gin",
@@ -100,7 +100,7 @@ const RECIPES = [
 		image:"img/margarita.jpg",
 		difficulty:"easy",
 		time:"5 mins",
-		base:"Tequila",
+		base:["Tequila"],
 		
 		ingredients: [
 			"50ml Tequila",
@@ -131,7 +131,7 @@ const RECIPES = [
 		image:"img/old-fashioned.jpg",
 		difficulty:"Easy",
 		time:"5 mins",
-		base:"Whiskey",
+		base:["Whiskey"],
 		
 		ingredients:[
 			"60ml bourbon or rye whiskey",
@@ -162,7 +162,7 @@ const RECIPES = [
 		image: "img/pina-colada.jpg",
 		difficulty: "Easy",
 		time: "5 mins",
-		base: "Rum",
+		base: ["Rum"],
 		
 		ingredients: [
 			"45ml white rum",
@@ -261,5 +261,5 @@ const RECIPES = [
 			"Do not over pour or it will be too strong",
 			"Top with iced tea lemon slowly to keep color"
 		]
-	}
+	},
 ]
