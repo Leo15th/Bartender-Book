@@ -34,7 +34,7 @@ function renderFeaturedRecipes(list) {
       <img
         src="${recipe.image}"
         alt="${recipe.name}"
-        class="w-full h-72 object-cover rounded-lg"
+        class="w-full h-72 object-cover object-[20%_20%] rounded-lg"
       >
       <h3 class="font-bold text-2xl capitalize min-h-[4rem]">${recipe.name}</h3>
       <a

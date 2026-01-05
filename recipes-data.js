@@ -98,7 +98,7 @@ const RECIPES = [
 		name:"Margarita",
 		desc:"Crisp, Tangy & Refreshing Classic",
 		image:"img/margarita.jpg",
-		difficulty:"easy",
+		difficulty:"Easy",
 		time:"5 mins",
 		base:["Tequila"],
 		
@@ -225,7 +225,7 @@ const RECIPES = [
 		]
 	},
 	{
-		id:"long-island iced tea",
+		id:"long-island-iced-tea",
 		name: "Long Island Iced Tea",
 		desc:"Strong, Refreshing & Deceptively Smooth",
 		image: "img/long-island.jpg",
@@ -262,4 +262,223 @@ const RECIPES = [
 			"Top with iced tea lemon slowly to keep color"
 		]
 	},
-]
+	{
+		id:"amaretto-sour",
+		name: "Amaretto Sour",
+		desc:"Sweet, nutty & perfectly balanced with a smooth citrus kick",
+		image: "img/amaretto-sour.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Liqueur"
+		],
+		ingredients:[
+			"60ml Amaretto",
+			"30ml fresh lemon juice",
+			"15ml sugar syrup",
+			"Egg white (optional)",
+			"Ice cubes",
+			"Lemon wheel and cherry for garnish"
+		],
+		method:[
+			"Pour Amaretto, lemon juice, sugar syrup, and egg white (if using) into a shaker",
+			"Dry shake (without ice) to emulsify the egg white",
+			"Add ice cubes and shake again until well chilled",
+			"Strain into a rocks glass filled with ice",
+			"Garnish with a lemon wheel and cherry"
+		],
+		tip:[
+			"Use fresh lemon juice for the best flavor",
+			"Egg white adds a creamy texture but can be omitted",
+			"Adjust sugar syrup to taste for desired sweetness"
+		]
+	},
+	{
+		id:"bacardi-cocktail",
+		name: "Bacardi Cocktail",
+		desc:"A refreshing and zesty cocktail with a perfect balance of sweetness and citrus",
+		image: "img/bacardi-cocktail.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Rum"
+		],
+		ingredients:[
+			"50ml Bacardi Superior Rum",
+			"25ml fresh lime juice",
+			"10ml grenadine syrup",
+			"Ice cubes",
+			"Lime wheel for garnish"
+		],
+		method:[
+			"Fill a shaker with ice cubes",
+			"Add Bacardi Superior Rum, fresh lime juice, and grenadine syrup",
+			"Shake well until chilled",
+			"Strain into a chilled cocktail glass",
+			"Garnish with a lime wheel"
+		],
+		tip:[
+			"Use fresh lime juice for the best flavor",
+			"Adjust grenadine syrup to taste for desired sweetness",
+			"Chill the glass beforehand to keep the cocktail cold"
+		],
+	},
+	{
+		id:"black-russian",
+		name: "Black Russian",
+		desc:"A simple yet bold cocktail with a rich coffee flavor",
+		image: "img/black-russian.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Vodka",
+			"Liqueur"
+		],
+		ingredients:[
+			"50ml Vodka",
+			"25ml Kahlua or coffee liqueur",
+			"Ice cubes"
+		],
+		method:[
+			"Fill a rocks glass with ice cubes",
+			"Add vodka and coffee liqueur",
+			"Stir gently to combine"
+		],
+		tip:[
+			"Use quality vodka and coffee liqueur for the best flavor",
+			"Adjust the ratio to taste for desired strength",
+			"Serve over ice in a rocks glass"
+		]
+	},
+	{
+		id:"bloody-mary",
+		name: "Bloody Mary",
+		desc:"A savory and spicy cocktail perfect for brunch",
+		image: "img/bloody-mary.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Vodka"
+		],
+		ingredients:[
+			"50ml Vodka",
+			"100ml tomato juice",
+			"15ml fresh lemon juice",
+			"2 dashes Worcestershire sauce",
+			"2 dashes hot sauce (Tabasco)",
+			"Pinch of salt and pepper",
+			"Ice cubes",
+			"Celery stalk and lemon wedge for garnish"
+		],
+		method:[
+			"Fill a tall glass with ice cubes",
+			"Add vodka, tomato juice, lemon juice, Worcestershire sauce, hot sauce, salt, and pepper",
+			"Stir well to combine",
+			"Garnish with a celery stalk and lemon wedge"
+		],
+		tip:[
+			"Adjust the amount of hot sauce to your preferred spice level",
+			"Use fresh lemon juice for the best flavor",
+			"Chill the glass beforehand to keep the cocktail cold"
+		]
+	},
+	{
+		id:"blue-hawaii",
+		name: "Blue Hawaii",
+		desc:"A tropical and vibrant cocktail with a refreshing taste",
+		image: "img/blue-hawaii.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Rum",
+			"vodka",
+			"Liqueur"
+		],
+		ingredients:[
+			"30ml light rum",
+			"30ml vodka",
+			"15ml blue curaçao",
+			"60ml pineapple juice",
+			"15ml blue huawaii syrup(optional)",
+			"15ml fresh lemon juice",
+			"Ice cubes",
+			"Pineapple slice and cherry for garnish"
+		],
+		method:[
+			"Fill a shaker with ice cubes",
+			"Add light rum, vodka, blue curaçao, pineapple juice, blue hawaii syrup, and lemon juice",
+			"Shake well until chilled",
+			"Strain into a tall glass filled with ice cubes",
+			"Garnish with a pineapple slice and cherry"
+		],
+		tip:[
+			"Use fresh pineapple juice for the best flavor",
+			"Adjust blue hawaii syrup to taste for desired sweetness",
+			"Chill the glass beforehand to keep the cocktail cold"
+		],
+	},
+	{
+		id:"blue-kamikaze",
+		name: "Blue Kamikaze",
+		desc:"A vibrant and tangy cocktail with a refreshing citrus kick",
+		image: "img/blue-kamikaze.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Vodka",
+			"Liqueur"
+		],
+		ingredients:[
+			"40ml Vodka",
+			"20ml blue curaçao",
+			"20ml fresh lime juice",
+			"20ml sugar syrup (optional)",
+			"Ice cubes",
+		],
+		method:[
+			"Fill a shaker with ice cubes",
+			"Add vodka, blue curaçao, fresh lime juice, and sugar syrup",
+			"Shake well until chilled",
+			"Strain into a chilled cocktail glass",
+			"Garnish with a lime wheel"
+		],
+		tip:[
+			"Use fresh lime juice for the best flavor",
+			"Adjust sugar syrup to taste for desired sweetness",
+			"Chill the glass beforehand to keep the cocktail cold"
+		]
+	},
+	{
+		id:"blue-lagoon",
+		name: "Blue Lagoon",
+		desc:"A bright and refreshing cocktail with a tropical twist",
+		image: "img/blue-lagoon.jpg",
+		difficulty:"Easy",
+		time:"5 mins",
+		base: [
+			"Vodka",
+			"Liqueur"
+		],
+		ingredients:[
+			"40ml Vodka",
+			"20ml blue curaçao",
+			"20ml fresh lime juice",
+			"20ml sugar syrup (optional)",
+			"Top up with lemonade or soda",
+			"Ice cubes"
+		],
+		method:[
+			"Fill a shaker with ice cubes",
+			"Add vodka, blue curaçao, fresh lime juice, and sugar syrup",
+			"Shake well until chilled",
+			"Strain into a chilled cocktail glass",
+			"Top up with lemonade or soda",
+			"Garnish with a lime wheel"
+		],
+		tip:[
+			"Use fresh lime juice for the best flavor",
+			"Adjust sugar syrup to taste for desired sweetness",
+			"Chill the glass beforehand to keep the cocktail cold"
+		]
+	},
+];

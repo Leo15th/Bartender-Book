@@ -14,7 +14,23 @@ function renderRecipes(list) {
             </div>
             <div class="p-4 text-center space-y-3">
                 <h3 class="text-2xl font-bold min-h-[4rem]">${recipe.name}</h3>
-                <p class="text-black">${recipe.base} &#8226 ${recipe.time} </p>
+                
+                <p class="text-white font-bold text-shadow-black text-shadow-lg flex justify-center gap-2 items-center">
+                    <span class="bg-zinc-700 px-3 py-1 rounded-lg">
+                        ${recipe.time}
+                    </span>
+
+                    <span class="relative bg-zinc-700 px-3 py-1 rounded-lg cursor-pointer"
+                        data-tooltip>
+                        ${recipe.base.length} bases
+                        <span class="tooltip hidden absolute left-1/2 -translate-x-1/2 top-full mt-2
+                            bg-black text-white text-sm px-3 py-2 rounded-lg
+                            w-max max-w-[220px] text-center shadow-xl z-50">
+                            ${recipe.base.join(", ")}
+                        </span>
+                    </span>
+                </p>
+
                 <a href="recipe.html?id=${recipe.id}"
                 class="inline-block bg-amber-400 text-black hover:text-white px-4 py-2 rounded-lg font-bold hover:bg-black text-shadow-amber-600 text-shadow-lg">View Recipe</a>
             </div>
@@ -22,18 +38,19 @@ function renderRecipes(list) {
         grid.appendChild(card);
     })
 }
-if (grid) {
-    renderRecipes(RECIPES);
-}
+// if (grid) {
+//     renderRecipes(RECIPES);
+// }
 
 filterButtons.forEach(button =>{
     button.addEventListener("click", ()=>{
+        const category = button.dataset.category ;
+        //Ui High Light
         filterButtons.forEach(btn => {
             btn.classList.remove("bg-amber-400", "text-black")
         });
             button.classList.add("bg-amber-400", "text-black")
-        const category = button.dataset.category ;
-
+        //Filter + render
         if (category === "all"){
             renderRecipes(RECIPES);
         } else {
@@ -50,7 +67,42 @@ filterButtons.forEach(button =>{
 const params = new URLSearchParams(window.location.search);
 const categoryFromURL = params.get("category");
 
-if (categoryFromURL && grid) {
-    const filteredRecipes = RECIPES.filter(recipe=>recipe.base.toLowerCase() === categoryFromURL.toLowerCase());
-    renderRecipes(filteredRecipes);
+// decide what to show first
+let recipesToShow = RECIPES;
+
+// if URL has category → filter
+if (categoryFromURL) {
+    recipesToShow = RECIPES.filter(recipe =>
+        recipe.base.some(b =>
+            b.toLowerCase() === categoryFromURL.toLowerCase()
+        )
+    );
+
+    // highlight correct button
+    filterButtons.forEach(btn => {
+        if (btn.dataset.category === categoryFromURL) {
+            btn.classList.add("bg-amber-400", "text-black");
+        } else {
+            btn.classList.remove("bg-amber-400", "text-black");
+        }
+    });
 }
+
+// render recipes ONCE
+if (grid) {
+    renderRecipes(recipesToShow);
+}
+
+document.addEventListener("click", (e) => {
+    const wrappers = document.querySelectorAll("[data-tooltip]");
+
+    wrappers.forEach(wrapper => {
+        const tooltip = wrapper.querySelector(".tooltip");
+
+        if (wrapper.contains(e.target)) {
+            tooltip.classList.toggle("hidden");
+        } else {
+            tooltip.classList.add("hidden");
+        }
+    });
+});
